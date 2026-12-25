@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>React.js to Full Stack Developer</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet"><link href="assets/css/responsive.css" rel="stylesheet">
+</head>
+<body>
+<header class="top">
+  <button class="btn d-lg-none" data-bs-toggle="offcanvas" data-bs-target="#side" aria-label="Open menu"><i class="bi bi-list"></i></button>
+  <a href="#home" class="logo"><i class="bi bi-signpost-split"></i> <span>React.js to Full Stack Developer</span></a>
+  <div class="search"><input id="q" class="form-control" type="search" placeholder="Search lessons" aria-label="Search lessons"><div id="results" class="list-group"></div></div>
+  <div class="overall"><div class="progress"><div id="bar" class="progress-bar"></div></div><b id="pct">0%</b></div>
+  <button id="theme" class="btn" aria-label="Toggle dark or light theme"><i class="bi bi-moon-stars"></i></button>
+</header>
+<div class="shell">
+  <nav id="side" class="offcanvas-lg offcanvas-start" aria-label="Course modules">
+    <div class="offcanvas-header"><b>Modules</b><button class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#side" aria-label="Close"></button></div>
+    <div class="offcanvas-body d-block"><div id="modules"></div><button id="reset" class="btn btn-outline-danger btn-sm m-3">Reset progress</button></div>
+  </nav>
+  <main id="main"></main>
+  <aside id="right"></aside>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-jsx.min.js"></script>
+<script src="assets/js/course-data.js"></script><script src="assets/js/progress.js"></script><script src="assets/js/quiz.js"></script><script src="assets/js/lesson-renderer.js"></script><script src="assets/js/search.js"></script><script src="assets/js/app.js"></script>
+</body>
+</html>

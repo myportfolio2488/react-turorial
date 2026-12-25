@@ -1,0 +1,21 @@
+const RAW = [
+["Web Development Fundamentals","How the Internet Works|Frontend vs Backend|HTML5 Fundamentals|CSS3 Fundamentals|JavaScript Introduction|Browser Developer Tools|HTTP, HTTPS and APIs"],
+["JavaScript Fundamentals","Variables – var, let, const|JavaScript Data Types|Operators|Conditional Statements|Loops|Functions|Arrow Functions|Arrays|Array Methods – map and forEach|filter, find and reduce|Objects|Object Methods|DOM Selection|DOM Manipulation|Events and Event Listeners|Event Bubbling and Delegation|Form Validation|LocalStorage and SessionStorage"],
+["Modern JavaScript ES6+","Template Literals|Destructuring|Spread Operator|Rest Parameters|Default Parameters|Optional Chaining and Nullish Coalescing|Import and Export|Callback Functions|Promises|Async and Await|Fetch API|JSON and Error Handling|Closures, Hoisting and Scope"],
+["React.js Introduction","What is React.js?|Why React?|React vs JavaScript|React vs Angular vs Vue|React vs Next.js|Virtual DOM and Reconciliation|React Installation with Vite and Project Structure"],
+["React Components and JSX","Understanding JSX|JSX Rules|Functional Components|Component Reusability|Nested Components|Props|Props Destructuring|Children Props|Conditional Rendering|Lists, Keys and Fragments"],
+["React State and Events","Understanding State|useState|Updating State|State vs Props|Event Handling|onClick and onChange|onSubmit|Controlled Components|React Forms and Validation|Lifting State Up"],
+["React Hooks","Introduction to Hooks|Rules of Hooks|useEffect|useEffect Dependencies|Cleanup Functions|useRef|useContext|useReducer|useMemo|useCallback|Custom Hooks|Practical Hooks Project"],
+["React Router","React Router Introduction|Installation and Setup|Routes and Route|Link and NavLink|useNavigate and useParams|Nested Routes|Protected Routes|404 Pages and Routing Project"],
+["API Integration","Understanding APIs|REST API Fundamentals|HTTP Methods|Fetch API in React|Axios|GET Requests|POST Requests|PUT, PATCH and DELETE|Loading and Error Handling|Search and Filters|Pagination|API Integration Project"],
+["State Management","State Management Concepts|Prop Drilling|Context API|useReducer with Context|Redux Fundamentals|Redux Toolkit|Store, Slices, Actions and Reducers|Redux Practical Project"],
+["React UI Development","React with Bootstrap 5.3|React with Tailwind CSS|Responsive Design|Reusable UI Components|Modals, Tabs and Accordions|Forms and Validation|Image Upload and Preview|UI Dashboard Project"],
+["Advanced React","Component Lifecycle|React Reconciliation|React.memo|Lazy Loading|Suspense|Code Splitting|Error Boundaries|Performance Optimization|Testing with Vitest|Production Build"],
+["Node.js and Express.js","What is Node.js?|Node Installation|npm and npx|Node Modules|CommonJS vs ES Modules|Creating a Node Server|Express.js Introduction|Express Routes|Middleware|Controllers|REST API Development|Environment Variables|Error Handling|File Uploads|API Testing|Backend Mini Project"],
+["MongoDB and Mongoose","Database Fundamentals|SQL vs NoSQL|MongoDB Introduction|MongoDB Atlas Setup|Database and Collections|Documents and CRUD|MongoDB Queries|Mongoose Introduction|Schema and Models|Relationships and Validation|Aggregation Basics|Node.js and MongoDB Integration"],
+["Authentication and Security","Authentication vs Authorization|User Registration|User Login|Password Hashing with bcrypt|JWT Authentication|Access and Refresh Tokens|Protected Routes|Role-Based Access Control|CORS and Input Validation|Security Best Practices"],
+["Next.js","What is Next.js?|React vs Next.js|Next.js Installation|App Router|Folder Structure|Pages and Layouts|Server Components|Client Components|Dynamic Routes|Loading and Error Pages|Route Handlers|Data Fetching|Metadata and SEO|Image Optimization|Server Actions Basics|Next.js Practical Project"],
+["Git, GitHub and Deployment","Git Introduction|Git Installation|Git Commands|GitHub Repository|Branching and Merging|Frontend Deployment|Backend Deployment and MongoDB Atlas|Domain, Environment Variables and Production Debugging"]];
+let n = 0;
+const MODULES = RAW.map(([title, list], i) => ({id: i + 1, title, lessons: list.split("|").map(t => ({day: ++n, title: t, module: i + 1}))}));
+const LESSONS = MODULES.flatMap(m => m.lessons);

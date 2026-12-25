@@ -1,0 +1,3 @@
+@media(max-width:1199px){.shell{grid-template-columns:18rem minmax(0,1fr)}#right{display:none}}
+@media(max-width:991px){.shell{display:block}#side{height:100%;position:fixed;top:0}.top{flex-wrap:wrap;position:static;height:auto;padding:.75rem}.search{order:5;flex-basis:100%;max-width:none}.overall{margin-left:auto}}
+@media(max-width:575px){.logo span,.overall .progress{display:none}.stats{grid-template-columns:repeat(2,1fr)}}
